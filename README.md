@@ -11,7 +11,7 @@ A personal finance tracking application for **Windows** and **Linux (Ubuntu)**, 
 
 ## Releases Overview
 
-Download the version that best fits your workflow from the [Releases](https://github.com "RositaHamidi FinanceTracker Releases") page:
+Download the version that best fits your workflow from the [Releases](https://github.com/RositaHamidi/FinanceTracker/releases) page:
 
 | Version | Interface | Setup Type | Files |
 | :--- | :--- | :--- | :--- |
@@ -24,7 +24,7 @@ Download the version that best fits your workflow from the [Releases](https://gi
 ## Installation & Usage
 
 ### 1. GUI Release `gui-v2.0.0` (Standalone App — Recommended)
-No installation is required for this version. Go to the [Releases](https://github.com "RositaHamidi FinanceTracker Releases") page, expand **Assets** under **`gui-v2.0.0`**, and follow the steps for your OS:
+No installation is required for this version. Go to the [Releases](https://github.com/RositaHamidi/FinanceTracker/releases) page, expand **Assets** under **`gui-v2.0.0`**, and follow the steps for your OS:
 
 * **Windows:**
   1. Download **`PersonalFinance-GUI-2.0.0.exe`**.
@@ -41,7 +41,7 @@ No installation is required for this version. Go to the [Releases](https://githu
 ---
 
 ### 2. GUI Release `gui-v1.0.6` (Installable App) (Under Developement)
-This version installs the desktop application onto your system. Expand **Assets** under the GUI release on the [Releases](https://github.com "RositaHamidi FinanceTracker Releases") page and follow the steps for your OS:
+This version installs the desktop application onto your system. Expand **Assets** under the GUI release on the [Releases](https://github.com/RositaHamidi/FinanceTracker/releases) page and follow the steps for your OS:
 
 * **Windows:**
   1. Download **`PersonalFinance-GUI-Setup-1.0.6.exe`**.
@@ -59,7 +59,7 @@ This version installs the desktop application onto your system. Expand **Assets*
 ---
 
 ### 3. `v1.0.0` (Terminal CLI)
-This version installs the command-line tool so you can run it from your terminal. Expand **Assets** under **`v1.0.0`** on the [Releases](https://github.com "RositaHamidi FinanceTracker Releases") page and follow the steps for your OS:
+This version installs the command-line tool so you can run it from your terminal. Expand **Assets** under **`v1.0.0`** on the [Releases](https://github.com/RositaHamidi/FinanceTracker/releases) page and follow the steps for your OS:
 
 * **Windows:**
   1. Download **`PersonalFinance-windows-setup-1.0.0.exe`** and run the installer.
